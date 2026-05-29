@@ -1,0 +1,99 @@
+.timetable-wrap {
+  overflow-x: auto;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.5rem;
+}
+
+.timetable-grid {
+  display: grid;
+  grid-template-columns: 130px repeat(5, 1fr);
+  gap: 0;
+  min-width: 900px;
+}
+
+.tt-header-cell {
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+}
+
+.tt-header-cell:last-child { border-right: none; }
+.tt-corner { color: var(--text-muted); }
+
+.tt-period-cell {
+  padding: 0.875rem 1rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  background: var(--bg-secondary);
+}
+
+.tt-period-cell.break-row {
+  background: rgba(240, 180, 41, 0.05);
+}
+
+.tt-cell {
+  padding: 0.625rem;
+  border-bottom: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+}
+
+.tt-cell:last-child { border-right: none; }
+
+.tt-cell.break-cell {
+  background: rgba(240, 180, 41, 0.04);
+}
+
+.break-label {
+  font-size: 0.72rem;
+  color: var(--accent-gold);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.subject-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: color-mix(in srgb, var(--sub-color) 12%, transparent);
+  color: var(--sub-color);
+  border: 1px solid color-mix(in srgb, var(--sub-color) 25%, transparent);
+  border-radius: 6px;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+  transition: all 0.2s;
+  cursor: default;
+}
+
+.subject-chip:hover {
+  background: color-mix(in srgb, var(--sub-color) 20%, transparent);
+}
+
+.sub-dot {
+  width: 5px;
+  height: 5px;
+  background: var(--sub-color);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
